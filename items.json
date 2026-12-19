@@ -1243,24 +1243,6 @@
    ]
   },
   {
-   "id": "11085820587",
-   "title": "Filson Tin Cloth Short Lined Cruiser Jacket Men's XL in Dark Tan. Brand New.",
-   "price": 263.28,
-   "total": 277.14,
-   "currency": "GBP",
-   "brand": "",
-   "size": "",
-   "condition": "",
-   "url": "https://www.vinted.co.uk/items/11085820587-filson-tin-cloth-short-lined-cruiser-jacket-mens-xl-in-dark-tan-brand-new",
-   "image": "https://images1.vinted.net/t/01_023cb_44gPzQYt1JTYZcmCip5Nhh6J/310x430/8b242d7f.webp?s=37264de803b7068965ba227527232a8435d88b32",
-   "favourites": 14,
-   "first_seen": "2026-12-04T19:45:07+00:00",
-   "last_seen": "2026-12-05T12:06:32+00:00",
-   "searches": [
-    "smw40xrgw"
-   ]
-  },
-  {
    "id": "11054614534",
    "title": "Filson Dark Green Flannel XL",
    "price": 29.49,
@@ -1837,24 +1819,6 @@
    ]
   },
   {
-   "id": "10942845361",
-   "title": "Filson vintage",
-   "price": 81.74,
-   "total": 86.53,
-   "currency": "GBP",
-   "brand": "",
-   "size": "",
-   "condition": "",
-   "url": "https://www.vinted.co.uk/items/10942845361-filson-vintage",
-   "image": "https://images1.vinted.net/t/03_02509_nbn4gsvY8nraN3y59ks2RJoz/310x430/0b201ef4.webp?s=2bc987e104091834ad81b324e66ecfa4d5c749df",
-   "favourites": 10,
-   "first_seen": "2026-11-26T01:48:41+00:00",
-   "last_seen": "2026-12-05T12:06:32+00:00",
-   "searches": [
-    "smw40xrgw"
-   ]
-  },
-  {
    "id": "10973105879",
    "title": "Filson waxed cotton chore hunting jacket boxy XL dakota green Style 20002798",
    "price": 135.0,
@@ -2180,6 +2144,19 @@
   }
  ],
  "runs": [
+  {
+   "at": "2026-12-19T13:18:53+00:00",
+   "searches": [
+    {
+     "id": "smw40xrgw",
+     "name": "Filson",
+     "source": null,
+     "count": 0,
+     "new": 0,
+     "error": "ActorClient.call() got an unexpected keyword argument 'timeout_secs'"
+    }
+   ]
+  },
   {
    "at": "2026-12-19T06:22:19+00:00",
    "searches": [
@@ -2790,21 +2767,8 @@
      "error": null
     }
    ]
-  },
-  {
-   "at": "2026-11-28T03:57:20+00:00",
-   "searches": [
-    {
-     "id": "smw40xrgw",
-     "name": "Filson",
-     "source": "free",
-     "count": 48,
-     "new": 2,
-     "error": null
-    }
-   ]
   }
  ],
- "updated_at": "2026-12-19T06:22:19+00:00",
- "last_apify_at": "2026-12-19T06:22:19+00:00"
+ "updated_at": "2026-12-19T13:18:53+00:00",
+ "last_apify_at": "2026-12-19T13:18:53+00:00"
 }
