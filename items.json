@@ -1639,24 +1639,6 @@
    ]
   },
   {
-   "id": "11032413756",
-   "title": "Filson Mackinaw Cruiser Jacket",
-   "price": 200.0,
-   "total": 210.7,
-   "currency": "GBP",
-   "brand": "",
-   "size": "",
-   "condition": "",
-   "url": "https://www.vinted.co.uk/items/11032413756-filson-mackinaw-cruiser-jacket",
-   "image": "https://images1.vinted.net/t/01_00411_Uy41GTjNXAMX6iEG1btwEvKY/310x430/078bca8d.webp?s=16177c5cf6fa37d98d2fa43e1c213a996a303866",
-   "favourites": 33,
-   "first_seen": "2026-12-01T02:22:40+00:00",
-   "last_seen": "2026-12-05T02:29:00+00:00",
-   "searches": [
-    "smw40xrgw"
-   ]
-  },
-  {
    "id": "10996803094",
    "title": "Filson long sleeve shirt",
    "price": 41.97,
@@ -2198,6 +2180,19 @@
   }
  ],
  "runs": [
+  {
+   "at": "2026-12-19T06:22:19+00:00",
+   "searches": [
+    {
+     "id": "smw40xrgw",
+     "name": "Filson",
+     "source": null,
+     "count": 0,
+     "new": 0,
+     "error": "ActorClient.call() got an unexpected keyword argument 'timeout_secs'"
+    }
+   ]
+  },
   {
    "at": "2026-12-19T00:36:36+00:00",
    "searches": [
@@ -2808,20 +2803,8 @@
      "error": null
     }
    ]
-  },
-  {
-   "at": "2026-11-27T22:02:12+00:00",
-   "searches": [
-    {
-     "id": "smw40xrgw",
-     "name": "Filson",
-     "source": "free",
-     "count": 48,
-     "new": 1,
-     "error": null
-    }
-   ]
   }
  ],
- "updated_at": "2026-12-19T00:36:36+00:00"
+ "updated_at": "2026-12-19T06:22:19+00:00",
+ "last_apify_at": "2026-12-19T06:22:19+00:00"
 }
