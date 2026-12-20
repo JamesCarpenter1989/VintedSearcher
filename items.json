@@ -1207,24 +1207,6 @@
    ]
   },
   {
-   "id": "11096445178",
-   "title": "Filson - Gilet/Vest - Sz XL",
-   "price": 45.0,
-   "total": 47.95,
-   "currency": "GBP",
-   "brand": "",
-   "size": "",
-   "condition": "",
-   "url": "https://www.vinted.co.uk/items/11096445178-filson-giletvest-sz-xl",
-   "image": "https://images1.vinted.net/t/04_006ce_Gv16rJpwLaAcc3Fr3sry43qd/310x430/a8d9c741.webp?s=063f24f7aad2f9ad7b98d0771ed2d391dc5da206",
-   "favourites": 8,
-   "first_seen": "2026-12-05T20:36:59+00:00",
-   "last_seen": "2026-12-06T02:23:17+00:00",
-   "searches": [
-    "smw40xrgw"
-   ]
-  },
-  {
    "id": "11067498146",
    "title": "Filson Men’s Multicolor Plaid Cotton Short Sleeve Shirt – XL",
    "price": 41.13,
@@ -1292,24 +1274,6 @@
    "favourites": 56,
    "first_seen": "2026-12-04T19:45:07+00:00",
    "last_seen": "2026-12-10T22:56:30+00:00",
-   "searches": [
-    "smw40xrgw"
-   ]
-  },
-  {
-   "id": "11054413012",
-   "title": "Men’s XL Filson wool button up shirt",
-   "price": 30.36,
-   "total": 32.58,
-   "currency": "GBP",
-   "brand": "",
-   "size": "",
-   "condition": "",
-   "url": "https://www.vinted.co.uk/items/11054413012-mens-xl-filson-wool-button-up-shirt",
-   "image": "https://images1.vinted.net/t/06_017b1_LFeZbGKDAjp2FpntR1Go7ahC/310x430/a9780aed.webp?s=3dbc5267ff78686be0318dd9416e0e55cea9bb42",
-   "favourites": 9,
-   "first_seen": "2026-12-04T19:45:07+00:00",
-   "last_seen": "2026-12-06T02:23:17+00:00",
    "searches": [
     "smw40xrgw"
    ]
@@ -2181,6 +2145,19 @@
  ],
  "runs": [
   {
+   "at": "2026-12-20T06:29:44+00:00",
+   "searches": [
+    {
+     "id": "smw40xrgw",
+     "name": "Filson",
+     "source": null,
+     "count": 0,
+     "new": 0,
+     "error": "ActorClient.call() got an unexpected keyword argument 'timeout_secs'"
+    }
+   ]
+  },
+  {
    "at": "2026-12-20T01:06:40+00:00",
    "searches": [
     {
@@ -2790,21 +2767,8 @@
      "error": null
     }
    ]
-  },
-  {
-   "at": "2026-11-29T10:32:42+00:00",
-   "searches": [
-    {
-     "id": "smw40xrgw",
-     "name": "Filson",
-     "source": "free",
-     "count": 48,
-     "new": 0,
-     "error": null
-    }
-   ]
   }
  ],
- "updated_at": "2026-12-20T01:06:40+00:00",
- "last_apify_at": "2026-12-20T01:06:40+00:00"
+ "updated_at": "2026-12-20T06:29:44+00:00",
+ "last_apify_at": "2026-12-20T06:29:44+00:00"
 }
