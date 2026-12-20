@@ -1081,24 +1081,6 @@
    ]
   },
   {
-   "id": "11113243824",
-   "title": "High quality Winter jacket",
-   "price": 175.0,
-   "total": 184.45,
-   "currency": "GBP",
-   "brand": "",
-   "size": "",
-   "condition": "",
-   "url": "https://www.vinted.co.uk/items/11113243824-high-quality-winter-jacket",
-   "image": "https://images1.vinted.net/t/01_00a13_BWbLXYjG2mbdgAcPZWsxSEvR/310x430/d1c34387.webp?s=fd99628a41c966d7bc4d4d0da6e81db1e979e959",
-   "favourites": 24,
-   "first_seen": "2026-12-06T20:38:28+00:00",
-   "last_seen": "2026-12-06T20:38:28+00:00",
-   "searches": [
-    "smw40xrgw"
-   ]
-  },
-  {
    "id": "11112774859",
    "title": "Filson Jungle Cloth Work Jacket",
    "price": 125.0,
@@ -1729,24 +1711,6 @@
    ]
   },
   {
-   "id": "10955535701",
-   "title": "CC Filson Raven Jacket Mens XL Black Insulated Quilted Full Zip Primaloft Coat",
-   "price": 93.42,
-   "total": 98.79,
-   "currency": "GBP",
-   "brand": "",
-   "size": "",
-   "condition": "",
-   "url": "https://www.vinted.co.uk/items/10955535701-cc-filson-raven-jacket-mens-xl-black-insulated-quilted-full-zip-primaloft-coat",
-   "image": "https://images1.vinted.net/t/06_00839_KKfJRvnUmNTN7arGma8CAytQ/310x430/032cd3b7.webp?s=040a72a40931e9ad3e221f58e75e7f316cd47d92",
-   "favourites": 7,
-   "first_seen": "2026-11-27T02:55:58+00:00",
-   "last_seen": "2026-12-06T20:38:28+00:00",
-   "searches": [
-    "smw40xrgw"
-   ]
-  },
-  {
    "id": "9930358948",
    "title": "Genuine Filson Jacket",
    "price": 325.0,
@@ -2054,6 +2018,19 @@
   }
  ],
  "runs": [
+  {
+   "at": "2026-12-20T22:29:20+00:00",
+   "searches": [
+    {
+     "id": "smw40xrgw",
+     "name": "Filson",
+     "source": null,
+     "count": 0,
+     "new": 0,
+     "error": "ActorClient.call() got an unexpected keyword argument 'timeout_secs'"
+    }
+   ]
+  },
   {
    "at": "2026-12-20T18:31:13+00:00",
    "searches": [
@@ -2664,21 +2641,8 @@
      "error": null
     }
    ]
-  },
-  {
-   "at": "2026-11-30T11:45:05+00:00",
-   "searches": [
-    {
-     "id": "smw40xrgw",
-     "name": "Filson",
-     "source": "free",
-     "count": 48,
-     "new": 2,
-     "error": null
-    }
-   ]
   }
  ],
- "updated_at": "2026-12-20T18:31:13+00:00",
- "last_apify_at": "2026-12-20T18:31:13+00:00"
+ "updated_at": "2026-12-20T22:29:20+00:00",
+ "last_apify_at": "2026-12-20T22:29:20+00:00"
 }
