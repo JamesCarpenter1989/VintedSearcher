@@ -1855,24 +1855,6 @@
    ]
   },
   {
-   "id": "10930273406",
-   "title": "Men’s Filson Swim Trunks",
-   "price": 62.28,
-   "total": 66.09,
-   "currency": "GBP",
-   "brand": "",
-   "size": "",
-   "condition": "",
-   "url": "https://www.vinted.co.uk/items/10930273406-mens-filson-swim-trunks",
-   "image": "https://images1.vinted.net/t/06_00f4b_ZJFgLAcE95VjVaQash8WZGCn/310x430/103cb5d5.webp?s=8272ff9a837f2a02e1d4653d42b971ef64a1767b",
-   "favourites": 2,
-   "first_seen": "2026-11-25T03:16:11+00:00",
-   "last_seen": "2026-12-07T02:36:29+00:00",
-   "searches": [
-    "smw40xrgw"
-   ]
-  },
-  {
    "id": "10922916149",
    "title": "Filson Shirt New Men XL White \"Only You Can Prevent Wildfires\" Smokey Bear USA Made",
    "price": 23.37,
@@ -2018,6 +2000,19 @@
   }
  ],
  "runs": [
+  {
+   "at": "2026-12-21T09:09:47+00:00",
+   "searches": [
+    {
+     "id": "smw40xrgw",
+     "name": "Filson",
+     "source": null,
+     "count": 0,
+     "new": 0,
+     "error": "ActorClient.call() got an unexpected keyword argument 'timeout_secs'"
+    }
+   ]
+  },
   {
    "at": "2026-12-21T02:15:10+00:00",
    "searches": [
@@ -2628,21 +2623,8 @@
      "error": null
     }
    ]
-  },
-  {
-   "at": "2026-12-01T21:20:04+00:00",
-   "searches": [
-    {
-     "id": "smw40xrgw",
-     "name": "Filson",
-     "source": "free",
-     "count": 48,
-     "new": 8,
-     "error": null
-    }
-   ]
   }
  ],
- "updated_at": "2026-12-21T02:15:10+00:00",
- "last_apify_at": "2026-12-21T02:15:10+00:00"
+ "updated_at": "2026-12-21T09:09:47+00:00",
+ "last_apify_at": "2026-12-21T09:09:47+00:00"
 }
