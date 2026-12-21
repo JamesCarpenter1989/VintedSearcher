@@ -1171,24 +1171,6 @@
    ]
   },
   {
-   "id": "11078951162",
-   "title": "Filson XL button up shirt",
-   "price": 18.71,
-   "total": 20.35,
-   "currency": "GBP",
-   "brand": "",
-   "size": "",
-   "condition": "",
-   "url": "https://www.vinted.co.uk/items/11078951162-filson-xl-button-up-shirt",
-   "image": "https://images1.vinted.net/t/01_010b0_bNeFcRM7UFQ1Nfsyy8WZ6PTy/310x430/3c9b4860.webp?s=5430948e229421a912bca82441031f5f8f154581",
-   "favourites": 2,
-   "first_seen": "2026-12-06T12:03:49+00:00",
-   "last_seen": "2026-12-07T13:40:11+00:00",
-   "searches": [
-    "smw40xrgw"
-   ]
-  },
-  {
    "id": "11067498146",
    "title": "Filson Men’s Multicolor Plaid Cotton Short Sleeve Shirt – XL",
    "price": 41.13,
@@ -2001,6 +1983,19 @@
  ],
  "runs": [
   {
+   "at": "2026-12-21T19:06:40+00:00",
+   "searches": [
+    {
+     "id": "smw40xrgw",
+     "name": "Filson",
+     "source": null,
+     "count": 0,
+     "new": 0,
+     "error": "ActorClient.call() got an unexpected keyword argument 'timeout_secs'"
+    }
+   ]
+  },
+  {
    "at": "2026-12-21T09:09:47+00:00",
    "searches": [
     {
@@ -2610,21 +2605,8 @@
      "error": null
     }
    ]
-  },
-  {
-   "at": "2026-12-02T17:30:39+00:00",
-   "searches": [
-    {
-     "id": "smw40xrgw",
-     "name": "Filson",
-     "source": "free",
-     "count": 48,
-     "new": 6,
-     "error": null
-    }
-   ]
   }
  ],
- "updated_at": "2026-12-21T09:09:47+00:00",
- "last_apify_at": "2026-12-21T09:09:47+00:00"
+ "updated_at": "2026-12-21T19:06:40+00:00",
+ "last_apify_at": "2026-12-21T19:06:40+00:00"
 }
