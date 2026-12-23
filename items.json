@@ -1009,24 +1009,6 @@
    ]
   },
   {
-   "id": "11099399333",
-   "title": "Men’s rainproof work jacket",
-   "price": 116.59,
-   "total": 123.12,
-   "currency": "GBP",
-   "brand": "",
-   "size": "",
-   "condition": "",
-   "url": "https://www.vinted.co.uk/items/11099399333-mens-rainproof-work-jacket",
-   "image": "https://images1.vinted.net/t/06_020f3_tnks3ZiJnfkzATYq7jxtSskd/310x430/9ff9325b.webp?s=f3dde15af2acaed390fcc9aeda9c858dd3ba946d",
-   "favourites": 4,
-   "first_seen": "2026-12-08T03:35:09+00:00",
-   "last_seen": "2026-12-09T14:58:13+00:00",
-   "searches": [
-    "smw40xrgw"
-   ]
-  },
-  {
    "id": "11129463459",
    "title": "Filson Mackinaw Wool Vest Mens XL C44 Heather Grey Gilet USA Made Style 20",
    "price": 99.99,
@@ -1621,42 +1603,6 @@
    ]
   },
   {
-   "id": "10996803094",
-   "title": "Filson long sleeve shirt",
-   "price": 41.97,
-   "total": 44.77,
-   "currency": "GBP",
-   "brand": "",
-   "size": "",
-   "condition": "",
-   "url": "https://www.vinted.co.uk/items/10996803094-filson-long-sleeve-shirt",
-   "image": "https://images1.vinted.net/t/03_00ad0_N7RMr8Wc6VkejiKj5Lvs9b1j/310x430/a61836c4.webp?s=452f812471fdd8c28cba502f64639308de4528c6",
-   "favourites": 0,
-   "first_seen": "2026-11-30T11:45:05+00:00",
-   "last_seen": "2026-12-09T14:58:13+00:00",
-   "searches": [
-    "smw40xrgw"
-   ]
-  },
-  {
-   "id": "10996504163",
-   "title": "Filson USA Made Wool Liner Vest XL -Forest Green-",
-   "price": 101.04,
-   "total": 106.79,
-   "currency": "GBP",
-   "brand": "",
-   "size": "",
-   "condition": "",
-   "url": "https://www.vinted.co.uk/items/10996504163-filson-usa-made-wool-liner-vest-xl-forest-green",
-   "image": "https://images1.vinted.net/t/05_015a1_YpxrAfdobLSoUxiKrZep72Um/310x430/ad5e4f05.webp?s=10e2411e85ddd36d8acca3a4e2543dbb451c7f94",
-   "favourites": 11,
-   "first_seen": "2026-11-30T11:45:05+00:00",
-   "last_seen": "2026-12-09T14:58:13+00:00",
-   "searches": [
-    "smw40xrgw"
-   ]
-  },
-  {
    "id": "11004295533",
    "title": "Filson Aberdeen Work Jacket, style number 20076931, size XL, in Blue Coal (navy).",
    "price": 139.5,
@@ -1928,6 +1874,19 @@
   }
  ],
  "runs": [
+  {
+   "at": "2026-12-23T17:27:01+00:00",
+   "searches": [
+    {
+     "id": "smw40xrgw",
+     "name": "Filson",
+     "source": null,
+     "count": 0,
+     "new": 0,
+     "error": "ActorClient.call() got an unexpected keyword argument 'timeout_secs'"
+    }
+   ]
+  },
   {
    "at": "2026-12-23T10:16:23+00:00",
    "searches": [
@@ -2538,21 +2497,8 @@
      "error": null
     }
    ]
-  },
-  {
-   "at": "2026-12-06T02:23:17+00:00",
-   "searches": [
-    {
-     "id": "smw40xrgw",
-     "name": "Filson",
-     "source": "free",
-     "count": 48,
-     "new": 0,
-     "error": null
-    }
-   ]
   }
  ],
- "updated_at": "2026-12-23T10:16:23+00:00",
- "last_apify_at": "2026-12-23T10:16:23+00:00"
+ "updated_at": "2026-12-23T17:27:01+00:00",
+ "last_apify_at": "2026-12-23T17:27:01+00:00"
 }
