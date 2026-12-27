@@ -811,24 +811,6 @@
    ]
   },
   {
-   "id": "11112655948",
-   "title": "Filson Ridgeway Pullover Fleece",
-   "price": 100.0,
-   "total": 105.7,
-   "currency": "GBP",
-   "brand": "",
-   "size": "",
-   "condition": "",
-   "url": "https://www.vinted.co.uk/items/11112655948-filson-ridgeway-pullover-fleece",
-   "image": "https://images1.vinted.net/t/06_00a35_m8yGUpZwZm4Q3MLd1vtUEyvd/310x430/b763dc14.webp?s=6316a2b0fcb5f1e74234a25b3f85be02ca50842c",
-   "favourites": 5,
-   "first_seen": "2026-12-06T20:38:28+00:00",
-   "last_seen": "2026-12-13T10:00:46+00:00",
-   "searches": [
-    "smw40xrgw"
-   ]
-  },
-  {
    "id": "11084604816",
    "title": "Filson tin cloth wax jacket size 44",
    "price": 170.0,
@@ -1208,6 +1190,19 @@
   }
  ],
  "runs": [
+  {
+   "at": "2026-12-27T10:25:40+00:00",
+   "searches": [
+    {
+     "id": "smw40xrgw",
+     "name": "Filson",
+     "source": null,
+     "count": 0,
+     "new": 0,
+     "error": "ActorClient.call() got an unexpected keyword argument 'timeout_secs'"
+    }
+   ]
+  },
   {
    "at": "2026-12-27T02:38:15+00:00",
    "searches": [
@@ -1818,21 +1813,8 @@
      "error": null
     }
    ]
-  },
-  {
-   "at": "2026-12-14T01:58:06+00:00",
-   "searches": [
-    {
-     "id": "smw40xrgw",
-     "name": "Filson",
-     "source": "free",
-     "count": 48,
-     "new": 2,
-     "error": null
-    }
-   ]
   }
  ],
- "updated_at": "2026-12-27T02:38:15+00:00",
- "last_apify_at": "2026-12-27T02:38:15+00:00"
+ "updated_at": "2026-12-27T10:25:40+00:00",
+ "last_apify_at": "2026-12-27T10:25:40+00:00"
 }
