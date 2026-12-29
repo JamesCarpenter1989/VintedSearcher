@@ -271,24 +271,6 @@
    ]
   },
   {
-   "id": "11207021897",
-   "title": "HABIT camo fleece pullover Xl",
-   "price": 15.0,
-   "total": 16.45,
-   "currency": "GBP",
-   "brand": "",
-   "size": "",
-   "condition": "",
-   "url": "https://www.vinted.co.uk/items/11207021897-habit-camo-fleece-pullover-xl",
-   "image": "https://images1.vinted.net/t/05_01a20_sWhyf1MiA9RjDyvizKM93MyY/310x430/b8058de6.webp?s=7c9aa98b0ef339dabf5fe077be5533db5f6e7d4d",
-   "favourites": 0,
-   "first_seen": "2026-12-14T01:58:06+00:00",
-   "last_seen": "2026-12-15T14:01:58+00:00",
-   "searches": [
-    "smw40xrgw"
-   ]
-  },
-  {
    "id": "11196722582",
    "title": "Vintage CC Filson Mackinaw 100% Wool Vest Gilet Red Black Buffalo Plaid XL Heritage Workwear",
    "price": 109.75,
@@ -883,24 +865,6 @@
    ]
   },
   {
-   "id": "11045702540",
-   "title": "Filson Moleskin Seattle Shirt",
-   "price": 45.0,
-   "total": 47.95,
-   "currency": "GBP",
-   "brand": "",
-   "size": "",
-   "condition": "",
-   "url": "https://www.vinted.co.uk/items/11045702540-filson-moleskin-seattle-shirt",
-   "image": "https://images1.vinted.net/t/05_019be_Mt3YQ1fLYytf7M9EssKqhoHo/310x430/7a92638b.webp?s=4ecff4ec847e02b3ef789b0e45aa9cbe2f0053c6",
-   "favourites": 14,
-   "first_seen": "2026-12-01T21:20:04+00:00",
-   "last_seen": "2026-12-15T14:01:58+00:00",
-   "searches": [
-    "smw40xrgw"
-   ]
-  },
-  {
    "id": "11044681139",
    "title": "Filson x Levi’s Denim Hunting Vest",
    "price": 200.0,
@@ -1190,6 +1154,19 @@
   }
  ],
  "runs": [
+  {
+   "at": "2026-12-29T21:15:38+00:00",
+   "searches": [
+    {
+     "id": "smw40xrgw",
+     "name": "Filson",
+     "source": null,
+     "count": 0,
+     "new": 0,
+     "error": "ActorClient.call() got an unexpected keyword argument 'timeout_secs'"
+    }
+   ]
+  },
   {
    "at": "2026-12-29T13:37:25+00:00",
    "searches": [
@@ -1800,21 +1777,8 @@
      "error": null
     }
    ]
-  },
-  {
-   "at": "2026-12-17T19:04:58+00:00",
-   "searches": [
-    {
-     "id": "smw40xrgw",
-     "name": "Filson",
-     "source": "free",
-     "count": 48,
-     "new": 0,
-     "error": null
-    }
-   ]
   }
  ],
- "updated_at": "2026-12-29T13:37:25+00:00",
- "last_apify_at": "2026-12-29T13:37:25+00:00"
+ "updated_at": "2026-12-29T21:15:38+00:00",
+ "last_apify_at": "2026-12-29T21:15:38+00:00"
 }
