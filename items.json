@@ -505,24 +505,6 @@
    ]
   },
   {
-   "id": "10807994046",
-   "title": "Stormy Kromer wool waistcoat",
-   "price": 80.0,
-   "total": 84.7,
-   "currency": "GBP",
-   "brand": "",
-   "size": "",
-   "condition": "",
-   "url": "https://www.vinted.co.uk/items/10807994046-stormy-kromer-wool-waistcoat",
-   "image": "https://images1.vinted.net/t/05_0213f_ESWuy1gKFFyyc4Emw64LF9FU/310x430/59bdb4fd.webp?s=915a0eeb42c9d48f305b206cd9a09e8d7b284fc0",
-   "favourites": 31,
-   "first_seen": "2026-12-11T12:04:41+00:00",
-   "last_seen": "2026-12-17T06:04:54+00:00",
-   "searches": [
-    "smw40xrgw"
-   ]
-  },
-  {
    "id": "10722357387",
    "title": "Men’s Filson Fleece in khaki XL",
    "price": 110.0,
@@ -1281,6 +1263,19 @@
  ],
  "runs": [
   {
+   "at": "2026-12-31T06:37:14+00:00",
+   "searches": [
+    {
+     "id": "smw40xrgw",
+     "name": "Filson",
+     "source": null,
+     "count": 0,
+     "new": 0,
+     "error": "ActorClient.call() got an unexpected keyword argument 'timeout_secs'"
+    }
+   ]
+  },
+  {
    "at": "2026-12-30T23:42:04+00:00",
    "searches": [
     {
@@ -1890,21 +1885,8 @@
      "error": null
     }
    ]
-  },
-  {
-   "at": "2026-12-18T21:12:02+00:00",
-   "searches": [
-    {
-     "id": "smw40xrgw",
-     "name": "Filson",
-     "source": "free",
-     "count": 48,
-     "new": 0,
-     "error": null
-    }
-   ]
   }
  ],
- "updated_at": "2026-12-30T23:42:04+00:00",
- "last_apify_at": "2026-12-30T23:42:04+00:00"
+ "updated_at": "2026-12-31T06:37:14+00:00",
+ "last_apify_at": "2026-12-31T06:37:14+00:00"
 }
