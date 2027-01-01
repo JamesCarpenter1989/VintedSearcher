@@ -361,24 +361,6 @@
    ]
   },
   {
-   "id": "11254215057",
-   "title": "Filson Mackinaw Wool Vest, Dark Grey",
-   "price": 95.0,
-   "total": 100.45,
-   "currency": "GBP",
-   "brand": "",
-   "size": "",
-   "condition": "",
-   "url": "https://www.vinted.co.uk/items/11254215057-filson-mackinaw-wool-vest-dark-grey",
-   "image": "https://images1.vinted.net/t/05_01229_j7o6XsAhxCUdQf69NXqTxfKo/310x430/15989946.webp?s=d58cc65e2e9e881f5ca33819642f5a1669a01764",
-   "favourites": 4,
-   "first_seen": "2026-12-18T09:45:11+00:00",
-   "last_seen": "2026-12-18T09:45:11+00:00",
-   "searches": [
-    "smw40xrgw"
-   ]
-  },
-  {
    "id": "11233624328",
    "title": "Filson Chore Jacket Blazer",
    "price": 135.0,
@@ -955,24 +937,6 @@
    ]
   },
   {
-   "id": "11084604816",
-   "title": "Filson tin cloth wax jacket size 44",
-   "price": 170.0,
-   "total": 179.2,
-   "currency": "GBP",
-   "brand": "",
-   "size": "",
-   "condition": "",
-   "url": "https://www.vinted.co.uk/items/11084604816-filson-tin-cloth-wax-jacket-size-44",
-   "image": "https://images1.vinted.net/t/04_00ed8_GACtbiK14dsXiUoQnv4riRTP/310x430/f5471945.webp?s=c2e7f82258853f4f6f79c537b4d7e1788e473492",
-   "favourites": 80,
-   "first_seen": "2026-12-04T19:45:07+00:00",
-   "last_seen": "2026-12-18T09:45:11+00:00",
-   "searches": [
-    "smw40xrgw"
-   ]
-  },
-  {
    "id": "11076750468",
    "title": "Vintage Style Mens Green Red Tartan Plaid Flannel Shirt XL Long Sleeve Button Up",
    "price": 30.0,
@@ -1298,6 +1262,19 @@
   }
  ],
  "runs": [
+  {
+   "at": "2027-01-01T11:16:01+00:00",
+   "searches": [
+    {
+     "id": "smw40xrgw",
+     "name": "Filson",
+     "source": null,
+     "count": 0,
+     "new": 0,
+     "error": "ActorClient.call() got an unexpected keyword argument 'timeout_secs'"
+    }
+   ]
+  },
   {
    "at": "2027-01-01T02:47:51+00:00",
    "searches": [
@@ -1908,21 +1885,8 @@
      "error": null
     }
    ]
-  },
-  {
-   "at": "2026-12-19T18:30:08+00:00",
-   "searches": [
-    {
-     "id": "smw40xrgw",
-     "name": "Filson",
-     "source": "free",
-     "count": 48,
-     "new": 2,
-     "error": null
-    }
-   ]
   }
  ],
- "updated_at": "2027-01-01T02:47:51+00:00",
- "last_apify_at": "2027-01-01T02:47:51+00:00"
+ "updated_at": "2027-01-01T11:16:01+00:00",
+ "last_apify_at": "2027-01-01T11:16:01+00:00"
 }
