@@ -1245,6 +1245,19 @@
  ],
  "runs": [
   {
+   "at": "2027-01-02T15:24:26+00:00",
+   "searches": [
+    {
+     "id": "smw40xrgw",
+     "name": "Filson",
+     "source": null,
+     "count": 0,
+     "new": 0,
+     "error": "ActorClient.call() got an unexpected keyword argument 'timeout_secs'"
+    }
+   ]
+  },
+  {
    "at": "2027-01-02T07:47:58+00:00",
    "searches": [
     {
@@ -1854,21 +1867,8 @@
      "error": "ActorClient.call() got an unexpected keyword argument 'timeout_secs'"
     }
    ]
-  },
-  {
-   "at": "2026-12-20T13:28:00+00:00",
-   "searches": [
-    {
-     "id": "smw40xrgw",
-     "name": "Filson",
-     "source": "free",
-     "count": 48,
-     "new": 0,
-     "error": null
-    }
-   ]
   }
  ],
- "updated_at": "2027-01-02T07:47:58+00:00",
- "last_apify_at": "2027-01-02T07:47:58+00:00"
+ "updated_at": "2027-01-02T15:24:26+00:00",
+ "last_apify_at": "2027-01-02T15:24:26+00:00"
 }
